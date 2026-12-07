@@ -1,0 +1,4 @@
+# Only README, LICENSE.md and licenses/ belong here.
+# The Setup .exe goes on the Releases page, never in the repo.
+*.exe
+*.zip
