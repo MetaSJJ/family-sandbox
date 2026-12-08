@@ -1,9 +1,9 @@
 # Family Sandbox
 
-**A free, offline block-building game for kids and families, for Windows.**
+**A free, and kids friendly offline block-building game for kids and families, for Windows.**
 Made by **Jason Siow**, a dad of two and founder of [Futurepreneur Academy](https://futurepreneur.io), together with his 7-year-old son.
 
-Build anything you can imagine, explore islands, go fishing, craft tools and armor, wire up turrets, and keep safe from the night-time monsters. Or switch to **Game Maker** to make and play blocky arcade games: obbies, races against computer runners, coin missions and Egg Dash (steal eggs from giant guardians across 11 biomes, hatch and level up pets, race the Grand Dash), with a leaderboard for everyone in the family.
+Inspired by the famous Minecraft and Roblox, this family-sandbox was created. Build anything you can imagine, explore islands, go fishing, craft tools and armor, wire up turrets, and keep safe from the night-time monsters. Or switch to **Game Maker** to make and play blocky arcade games: obbies, races against computer runners, coin missions and Egg Dash (steal eggs from giant guardians across 11 biomes, hatch and level up pets, race the Grand Dash), with a leaderboard for everyone in the family.
 
 ## Why parents can relax
 
