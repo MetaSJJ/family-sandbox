@@ -56,7 +56,6 @@ Family Sandbox was built with AI in about 15 minutes a day, with my son as the t
 If you'd like to **learn AI as a family** and build your own game with your kids, Futurepreneur Academy runs a **weekend bootcamp** for parents and kids. No coding experience needed.
 
 **Register your interest or send a request:**
-- **WhatsApp:** [+60 19-779 5331](https://wa.me/60197795331?text=Hi%20Jason%2C%20I%27m%20interested%20in%20the%20AI%20family%20game-building%20bootcamp)
   (tell us your name, your kids' ages, and your preferred dates or city)
 - **Website:** [futurepreneur.io](https://futurepreneur.io)
 - **Here on GitHub:** open an [issue](../../issues/new) titled "Bootcamp request" or "Feature request" (please don't post phone numbers or children's details publicly)
